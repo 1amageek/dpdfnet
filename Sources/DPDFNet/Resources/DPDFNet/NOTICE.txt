@@ -1,0 +1,8 @@
+DPDFNet baseline by Ceva, Inc. Licensed under Apache License 2.0.
+Upstream: https://huggingface.co/Ceva-IP/DPDFNet/blob/3b0a4ee55df845f6afd6be7e3253cdf5dbcfe634/onnx/baseline.onnx
+Upstream SHA-256: debaf0e8893479fca91b8b4c1eae8db195aa8980ccc9012f5809fde2b738151a
+Graph optimizations: fast-dpdfnet by Suyash Singh, Apache License 2.0.
+https://github.com/suyash-singh101/fast-dpdfnet/tree/04a2b380382b8fe338ec3422865d9d12ef8f437c
+Modified graph: optimize_t1_onnx(baseline, destination, quantize_qint8=False).
+Bundled graph SHA-256: 846d5915f723cea813110a3000fbf9aa21cfb248db5152e84fe84d67f04c40d2
+initial-normalization.json contains erb_norm_init followed by spec_norm_init from that graph.
